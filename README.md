@@ -65,6 +65,8 @@ To sustain growth, BTGS must strengthen off-peak months, expand beyond key state
 <img width="609" height="388" alt="btgs dash" src="https://github.com/user-attachments/assets/70d66c24-7f66-4cd0-902b-cdb7453d9274" />
 
 
+<img width="603" height="364" alt="btgs dash2" src="https://github.com/user-attachments/assets/33c9c168-af25-45b2-ac8c-c6ce7a61d670" />
+
 ---
 
 ## Insights Deep Dive  
@@ -148,11 +150,13 @@ Based on the insights and findings above, I would recommend the store owner and 
 
 ---
 
-## Assumptions and Caveats
-- **Dataset size discrepancy:** Analysis is based on **655 rows**. Results may change with the full dataset.  
-- **Messy fields:** Refund dates & some shipping costs were invalid and excluded.  
-- **AOV collapse cause:** Requires channel-level and discount-level data for confirmation.  
-- **Geographic data:** Based on shipping addresses only — billing addresses may differ.  
-- **Sample size:** 655 rows = limited; insights are **directional, not definitive**.  
+## Assumptions & Caveats  
+
+- **Dataset size limitation:** The dataset analyzed contained only **655 rows**, which may not represent the full transactional history. Results should be treated as indicative, not definitive.  
+- **AOV collapse:** Observed decline from **$412 (2019) → $23 (2022)** is a strong signal, but root causes (discounts, product mix, pricing changes) require channel- or promotion-level data to validate.  
+- **Geographic accuracy:** Analysis of states and regions is based on shipping address fields. If billing vs. shipping addresses differ, customer concentration may be overstated or understated.  
+- **Standardization decisions:** **“Gray”** was standardized to **“Grey”** to ensure consistent grouping in product color analysis.  
+- **Missing / messy fields:** Some **shipping_cost** values and **refund dates** were excluded due to non-sensible entries.  
+- **Small sample caveat:** Given the limited dataset size, trends should be interpreted as **directional insights** rather than absolute measures for high-stakes business decisions.  
 
 ---
